@@ -25,8 +25,9 @@ export default function PanelSimulacion({ reloj, setReloj, cupon, setCupon, pued
           <div className="panel-fila">
             <button onClick={() => sumar(30)}>+30 min</button>
             <button onClick={() => sumar(120)}>+2 h</button>
-            <button onClick={onAvanzar} disabled={!puedeAvanzar}>Avanzar etapa ▶</button>
+            <button onClick={onAvanzar} disabled={!puedeAvanzar} title="Simula la confirmación del chofer o del distribuidor">Avanzar etapa ▶</button>
           </div>
+          <p className="panel-nota">Las etapas no avanzan con el reloj: «Avanzar etapa» simula la confirmación del chofer.</p>
           <div className="panel-fila">
             <label>
               <input type="checkbox" checked={cupon} onChange={(e) => setCupon(e.target.checked)} /> Tiene cupón
